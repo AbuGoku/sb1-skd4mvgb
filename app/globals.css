@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-surface: #0B0F14;
+  --color-surface-elev: #111827;
+  --color-text: #E6E9EE;
+  --color-muted: #9AA4B2;
+  --color-accent: #7C5CFF;
+  --color-accent-2: #22D3EE;
+}
+
+@layer base {
+  :root {
+    --background: 220 25% 6%;
+    --foreground: 220 10% 92%;
+    --card: 220 20% 10%;
+    --card-foreground: 220 10% 92%;
+    --popover: 220 20% 10%;
+    --popover-foreground: 220 10% 92%;
+    --primary: 260 80% 68%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 220 10% 92%;
+    --muted: 220 15% 15%;
+    --muted-foreground: 220 10% 64%;
+    --accent: 188 80% 54%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 20% 20%;
+    --input: 220 20% 15%;
+    --ring: 260 80% 68%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-[--color-surface] text-[--color-text];
+  }
+}
+
+@layer utilities {
+  .bg-gradient-accent {
+    background: linear-gradient(45deg, var(--color-accent), var(--color-accent-2));
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
